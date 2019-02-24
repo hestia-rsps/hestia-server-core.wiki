@@ -16,4 +16,4 @@ class PlayerLoginEncoder : MessageEncoder<PlayerLogin>() {
 
 }
 ```
-> Note as the message is a [Kotlin data class](https://kotlinlang.org/docs/reference/data-classes.html) we can use [destructured declarations](https://kotlinlang.org/docs/reference/multi-declarations.html) to make getting message data easier.
+> The message is a [Kotlin data class](https://kotlinlang.org/docs/reference/data-classes.html) we can use [destructured declarations](https://kotlinlang.org/docs/reference/multi-declarations.html) to make getting message data easier.
