@@ -2,6 +2,12 @@ Network messages are containers for transferring data, messages are decoded usin
 
 Messages are normally [Kotlin data classes](https://kotlinlang.org/docs/reference/data-classes.html)
 
-An example of a message which sends the allocated world id from the social-server to the game-server:
+SocialDetails; an example implementation of a message
 
-`data class SocialDetails(val world: Int): Message`
+```
+/**
+ * Notification that the world is now registered on the world-server
+ * @param world The allocated world id
+ */
+data class SocialDetails(val world: Int): Message
+```
