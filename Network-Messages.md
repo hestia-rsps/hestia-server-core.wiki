@@ -12,4 +12,4 @@ An example implementation of a message:
 data class PlayerLogin(val name: String, val entity: Int, val client: Int): Message
 ```
 
-It is recommended to use [Kotlin data classes](https://kotlinlang.org/docs/reference/data-classes.html) to make [encoding](https://github.com/hestia-rsps/hestia-server-core/wiki/Message-Encoder) easier.
+> It is recommended to use [Kotlin data classes](https://kotlinlang.org/docs/reference/data-classes.html) to make [encoding](https://github.com/hestia-rsps/hestia-server-core/wiki/Message-Encoder) easier.
