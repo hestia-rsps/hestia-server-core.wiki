@@ -11,20 +11,20 @@ Packet -> Byte data
 
 ## Simple pipeline
 ```
-        //Encoder & decoders
-        val codec: Codec
-        val dispatcher: Dispatcher
+//Encoder & decoders
+val codec: Codec
+val dispatcher: Dispatcher
 
-        //Channel pipeline
-        val pipeline = Pipeline {
-            it.addLast(SimplePacketDecoder(codec))//Decodes bytes into packets
-        }
+//Channel pipeline
+val pipeline = Pipeline {
+    it.addLast(SimplePacketDecoder(codec))//Decodes bytes into packets
+}
 
-        pipeline.apply {
-            add(SimpleMessageDecoder(codec))//Decodes packets into messages
-          
-            add(SimpleMessageHandler(dispatcher))//Sends messages to correct MessageHandlers
+pipeline.apply {
+    add(SimpleMessageDecoder(codec))//Decodes packets into messages
+  
+    add(SimpleMessageHandler(dispatcher))//Sends messages to correct MessageHandlers
             
-            add(SimpleMessageEncoder(codec))//Encodes messages into packets and packets into data
-        }
+    add(SimpleMessageEncoder(codec))//Encodes messages into packets and packets into data
+}
 ```
