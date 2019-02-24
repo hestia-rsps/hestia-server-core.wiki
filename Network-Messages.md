@@ -1,0 +1,1 @@
+Network messages are containers for transferring data, messages are decoded using MessageDecoder from inbound packets and encoded using MessageEncoder to outbound packets.
