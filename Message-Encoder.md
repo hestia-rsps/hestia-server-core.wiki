@@ -1,0 +1,1 @@
+An encoder writes the data inside a [Message](https://github.com/hestia-rsps/hestia-server-core/wiki/Network-Messages) into a Packet to be sent over the Network.
